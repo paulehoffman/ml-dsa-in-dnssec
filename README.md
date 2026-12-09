@@ -28,6 +28,8 @@ Pull requests are welcome. This repo will probably become useless around March 2
 
 - [jdnssec-tools](https://github.com/dblacka/jdnssec-tools) (starting in 0.22.1) 
 
+- [Sigillum](https://github.com/ptudor/sigillum-dnssec) (starting in [1.3.0](https://github.com/ptudor/sigillum-dnssec/releases/tag/v1.3.0)). Supports ML-DSA-44-only zones and permanent parallel signing with a classical algorithm. [Announcement and deployment notes](https://lnkd.in/p/gu9MGiYW).
+
 # Test zones
 
 - mldsa.huque.com (signed by Shumon Huque, alg 18, compact denial of existence)
@@ -42,6 +44,8 @@ Pull requests are welcome. This repo will probably become useless around March 2
 
 - `mldsa44.frankenmodel.com` signed using Loop, alg 18, following the [article on simple manual signing](https://akira.org/blog/eeecfa96-bba4-11f1-9653-d83adda33030/)
 
+- `mldsa44.ptudor.net` signed using Sigillum, alg 18
+
 # Libraries
 
 <https://codeberg.org/miekg/dns> supports ML-DSA-44 since 0.6.98.
@@ -51,5 +55,7 @@ Pull requests are welcome. This repo will probably become useless around March 2
 - <https://codeberg.org/pawal/gonemaster> supports ML-DSA-44 since 1.7.1.
 
 - <https://github.com/shuque/adns_server> An authoritative DNS server for testing and prototyping
+
+- [Sigillum Validator](https://github.com/ptudor/sigillum-dnssec/tree/v1.3.0/validator) supports ML-DSA-44 starting in 1.3.0 and reports the classical and ML-DSA-44 validation paths separately. [Live instance](https://www.any53.com/dnssec/?domain=mldsa44.ptudor.net&mode=extended&type=TXT).
 
 # Future
